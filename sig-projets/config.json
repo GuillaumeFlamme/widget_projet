@@ -8,5 +8,10 @@
   "avatarItems": "",
   "backgroundItemId": "",
   "brickMinWidth": "",
-  "sidebarWidth": ""
+  "sidebarWidth": "",
+  "portalButtonLabel": "Portail SIG",
+  "portalButtonSub": "",
+  "portalButtonStyle": "plein",
+  "portalButtonColor": "",
+  "portalButtonTextColor": ""
 }
